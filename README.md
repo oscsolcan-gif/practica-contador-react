@@ -11,7 +11,9 @@ pnpm dev
 
 ## El componente `Contador`
 
-Tiene un título, el valor actual y cuatro botones: **Decrementar**, **Incrementar**, **Reset** y **Saludar** (este último escribe en consola `El valor actual del contador es: X`).
+Tiene un título, el valor actual y cuatro botones: **Decrementar**, **Incrementar**, **Reset** y **Saludar**.
+
+**Saludar no cambia nada en pantalla**: escribe en la **consola del navegador** (F12, pestaña Consola) el mensaje `El valor actual del contador es: X`, donde X es el valor de ese contador en ese momento (punto 4 de la tarea del temario, `handleSaludo`). Cada contador saluda con su propio valor.
 
 ### Props
 
